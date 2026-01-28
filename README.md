@@ -312,7 +312,3 @@ Rule going forward:
 * GitHub Actions CI/CD trigger
 * Prod vs staging Cloud Run split
 * Cost optimization
-
-
-
-You earned this win.
